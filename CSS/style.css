@@ -1,0 +1,664 @@
+* {
+  color: Gray 4;
+}
+
+body {
+  overflow-x: hidden;
+  /* Hide scrollbars */
+
+}
+
+.testimonials {
+  margin-left: 106px;
+}
+
+.testimonials1 {
+  display: block;
+  width: 33px;
+  margin-bottom: -18px;
+}
+
+.raza1 {
+  padding-left: 160px;
+}
+
+.fasahat7 {
+  padding-left: 18px;
+}
+
+.fasahat {
+  margin-left: 156px;
+  font-family: Days One;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 28px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  width: 403px;
+  height: 36px;
+  top: 31px;
+  color: #2B4448;
+
+}
+
+.btnimg3 {
+  width: 574px;
+  height: 417px;
+  top: 2px;
+  padding-right: 31px;
+  max-width: 100%;
+}
+
+.btnimg4 {
+  width: 476px;
+  height: 337px;
+  margin-top: 50px;
+  left: 693px;
+
+}
+
+.btnimg5 {
+  width: 405px;
+  height: 211px;
+  margin-left: 160px;
+
+}
+
+.btnimg6 {
+  width: 295px;
+  height: 212px;
+  top: 99px;
+  left: 398px;
+  padding-left: 0px;
+  margin-left: 210px;
+}
+
+.fasahat8 {
+  padding-left: 312px;
+  color: #1E5DBC;
+  padding-top: 0px;
+}
+
+.btnimg7 {
+  width: 280px;
+  height: 213px;
+  top: 99px;
+  left: 795px;
+  margin-left: 95%;
+  opacity: 1;
+}
+
+.btnimg5 h5 {
+  font-family: Days One;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: uppercase;
+}
+
+.mt-2 {
+  color: #1E5DBC;
+}
+
+.mt-23 {
+  color: #1E5DBC;
+  margin-left: 129%;
+}
+
+.button1 {
+  font-family: Days One;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 2%;
+  text-align: center;
+  vertical-align: middle;
+  text-transform: uppercase;
+  color: #1E5DBC;
+  border-color: #1E5DBC;
+
+
+  width: 240;
+  height: 50;
+  top: 508px;
+  left: 466px;
+  opacity: 1;
+  border-width: 1px;
+  padding-top: 15px;
+  padding-right: 20px;
+  padding-bottom: 15px;
+  padding-left: 20px;
+  gap: 10px;
+
+}
+
+.fasahat6 {
+  display: block;
+  text-align: center;
+  font-family: DM Sans;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: #1E5DBC;
+  margin-bottom: 10px;
+  margin-left: 142px;
+}
+
+
+.car {
+  width: 476px;
+  height: 69px;
+  top: 30px;
+  left: 693px;
+  font-family: Days One;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 28px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+
+}
+
+.raza {
+  width: 1169px;
+  height: 632px;
+  opacity: 1;
+  top: 937px;
+  left: 136px;
+  padding-left: 81px;
+  padding-right: 81px;
+  padding-top: 1%;
+}
+
+/* Main container */
+.gari-ka-box {
+  position: relative;
+  width: 100%;
+  max-width: 1107px;
+  margin: auto;
+  height: 700px;
+  left: 50px;
+}
+
+/* Picture of car */
+.gari-tasweer {
+  width: 1305px;
+  height: 700px;
+  top: 2440px;
+  left: 135px;
+  padding-left: 156px;
+  opacity: 1;
+  padding-right: 244px;
+}
+
+/* Content box jo tasweer ke upar aayega */
+.half-overlap-box1 {
+  position: absolute;
+  width: 476px;
+  height: 408px;
+  top: 300px;
+  left: 0%;
+  opacity: 1;
+
+  background: rgba(255, 255, 255, 0.9);
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transform: translateY(-50%);
+}
+
+/* Heading style */
+.half-overlap-box1 h2 {
+  color: #000;
+  font-size: 28px;
+  margin-bottom: 5px;
+}
+
+.half-overlap-box1 h3 {
+  color: #555;
+  font-size: 9px;
+  margin-bottom: 20px;
+}
+
+.hat {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  width: 347px;
+  height: 54px;
+  opacity: 1;
+  top: 255px;
+  left: 50px;
+
+}
+
+.features li {
+  width: 315px;
+  height: 28px;
+  top: 33px;
+  left: 26px;
+  font-family: DM Sans;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+
+}
+
+/* Features list */
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+}
+
+.features li {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.checkbox {
+  margin-right: 10px;
+}
+
+.checked {
+  color: #0066cc;
+}
+
+/* Button style */
+.button {
+  background: #0066cc;
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.button:hover {
+  background: #0055aa;
+}
+
+.fasahat1 {
+  text-align: start;
+  font-family: Days One;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 28px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  color: #2B4448;
+  margin-bottom: 40px;
+  margin-left: 120px;
+}
+
+.training-item {
+  background-color: white;
+  padding: 30px 25px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  height: 100%;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.training-item:hover {
+  transform: translateY(-5px);
+}
+
+.quote-img {
+  width: 40px;
+  margin-bottom: 20px;
+  margin-right: 255px;
+}
+
+.testimonial-text {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  color: #333;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.client-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.client-img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.client-details {
+  text-align: left;
+}
+
+.client-name {
+  font-family: DM Sans;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #1E5DBC;
+}
+
+.client-location {
+  font-family: DM Sans;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  color: #666;
+}
+
+.hat1,
+.hat2,
+.hat3,
+.hat4,
+.rob1,
+.rob2,
+.rob3,
+.name1,
+.name2,
+.santa1,
+.Asp1,
+.lorem1,
+.pop1 {
+  all: unset;
+}
+
+
+.hat1 {
+  margin-left: -260px;
+  margin-bottom: 30px;
+}
+
+.rob1 {
+  margin-left: -705px;
+  width: 18%;
+  margin-bottom: 320px;
+}
+
+.rob2 {
+  width: 25%;
+  height: 20%;
+  margin-left: -378px;
+  margin-top: 180px;
+}
+
+.name1 {
+  width: 1942px;
+  height: 282px;
+  top: 335px;
+  left: 129px;
+  font-weight: 702;
+  font-size: 18px;
+  line-height: 396px;
+  letter-spacing: 0%;
+  color: #1E5DBC;
+  margin-left: -110px;
+
+}
+
+.santa1 {
+  margin-left: -417px;
+  height: 78px;
+  margin-top: 210px;
+}
+
+.pop1 {
+  margin-left: -712px;
+  width: 18%;
+  margin-bottom: 429px;
+  padding-left: 0px;
+}
+
+.lorem1 {
+  margin-left: -66px;
+  text-align: start;
+  width: 296px;
+  height: 114px;
+  margin-top: 52px;
+  font-weight: 400;
+}
+
+.rob3 {
+  width: 24%;
+  height: 20%;
+  margin-top: 180px;
+  margin-left: -81%;
+}
+
+.name2 {
+  color: #1E5DBC;
+  font-weight: 702px;
+  width: 1942px;
+  height: 282px;
+  margin-top: 179px;
+  margin-left: -124px;
+  line-height: 28px;
+  font-weight: 701;
+}
+
+.Asp1 {
+  margin-left: -418px;
+  margin-top: 206px;
+}
+
+.row.col-sm-12.AK1 {
+  margin-left: -7px;
+}
+
+.hat2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  width: 296px;
+  height: 114px;
+  top: 184px;
+  left: 41px;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  text-align: start;
+  margin-left: 31px;
+}
+
+.testimonials-section {
+  padding: 60px 0;
+}
+
+.hat3 {
+  width: 1942px;
+  height: 282px;
+  top: 335px;
+  left: 129px;
+  font-weight: 702;
+  font-size: 18px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  color: #1E5DBC;
+
+}
+
+.hat4 {
+  margin-left: -46px;
+}
+
+.text-center {
+  margin-top: -10px;
+  text-align: center !important;
+  margin-bottom: 3%;
+}
+
+.fasahat7 {
+  font-family: DM Sans;
+  font-weight: 700px;
+  font-style: Bold;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  width: 415px;
+  height: 21px;
+  left: 737px;
+  color: #1E5DBC;
+  margin-left: -4%;
+}
+
+.fasahat10 {
+  font-family: DM Sans;
+  font-weight: 700px;
+  font-style: Bold;
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  text-transform: uppercase;
+  width: 415px;
+  height: 21px;
+  left: 737px;
+  color: #1E5DBC;
+  margin-left: 24%;
+}
+
+
+.bg-secondary-subtle {
+  background-color: var(--bs-secondary-bg-subtle) !important;
+  margin-top: -47%;
+}
+
+.f1 {
+  text-align: center;
+  font-family: DM Sans;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18px;
+  line-height: 320%;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  background: #1E5DBC;
+}
+
+/* Blue Section Styling */
+.blue-section {
+  position: relative;
+  margin-top: 80px;
+  margin-bottom: 130px;
+
+}
+
+.blue-background {
+  width: 1145.9320068359375;
+  height: 700.024169921875;
+  overflow: hidden;
+  margin-right: 300px;
+
+}
+
+.blue-background img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+}
+
+.contact-form-box {
+  background: rgb(247, 248, 246);
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  position: relative;
+  top: -550px;
+  z-index: 10;
+
+
+}
+
+.contact-form-box h3 {
+  color: black;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.form-control {
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+}
+
+.form-control:focus {
+  border-color: #dc3545;
+  box-shadow: 0 0 0 0.25rem rgba(220, 53, 69, .25);
+}
+
+.banner-text {
+  position: absolute;
+  top: 0px;
+
+}
+
+.btnimg8 {
+  width: 30;
+  height: 15;
+  top: 1px;
+  left: 1px;
+  border-width: 2px;
+
+
+}
+
+.fasahat4 {
+  background-color: #2B4448;
+  color: white;
+
+}
+
+.fasahat5 p {
+  font-size: small;
+  width: 274;
+  height: 24;
+  top: 327px;
+  left: 220px;
+  color: white;
+
+}
+
+.fasahat5 h5 {
+  color: white;
+}
+
+.fasahat5 img {
+  width: 64px;
+  height: 64px;
+  opacity: 1;
+  top: 295px;
+  left: 136px;
+}
+
+.hat8 {
+  margin-bottom: 8%;
+}
